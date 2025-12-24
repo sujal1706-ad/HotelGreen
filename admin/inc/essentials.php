@@ -1,5 +1,5 @@
 <?php
-
+require_once('config.php');
 //FRONTEND
 define('SITE_URL','http://localhost/Hotel%20Green/HG/');
 define('ROOMS_IMG_PATH', '/Hotel Green/HG/Images/Rooms/');
@@ -13,7 +13,7 @@ define('USERS_FOLDER', 'Users/');
 define('FACILITIES_FOLDER', 'Facilities/');
 
 //sendgrid api key
-define('SENDGRID_API_KEY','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');
+// define('SENDGRID_API_KEY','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');
 define('SENDGRID_EMAIL','sujaldevmurari17@gmail.com');
 define('SENDGRID_NAME','Hotel Green');
 
