@@ -1,0 +1,21 @@
+.custom-bg {
+    background-color: hsla(120, 48%, 53%, 1.00);
+    border: none;
+}
+
+.custom-bg:hover {
+    background-color: hsl(120, 46.50%, 44.70%);
+    border: none;
+}
+
+.h-line{
+    width: 150px;
+    height: 1.7px;
+    margin: 0 auto;
+}
+
+.custom-alert{
+    position: fixed;
+    top: 185px;
+    right: 25px;
+}
