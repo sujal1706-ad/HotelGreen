@@ -13,7 +13,7 @@ define('USERS_FOLDER', 'Users/');
 define('FACILITIES_FOLDER', 'Facilities/');
 
 //sendgrid api key
-// define('SENDGRID_API_KEY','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');
+
 define('SENDGRID_EMAIL','sujaldevmurari17@gmail.com');
 define('SENDGRID_NAME','Hotel Green');
 
